@@ -1,0 +1,26 @@
+{
+  "name": "cli-de-tarefas",
+  "version": "1.0.0",
+  "description": "- Aplicação de terminal para criar, listar, concluir e filtrar tarefas, guardadas em ficheiro JSON.",
+  "main": "src/index.js",
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": " npm run clean && tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paulovictorarmando/CLI-de-Tarefas.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/paulovictorarmando/CLI-de-Tarefas/issues"
+  },
+  "homepage": "https://github.com/paulovictorarmando/CLI-de-Tarefas#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
