@@ -8,7 +8,7 @@ lerna-debug.log*
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
-
+dist
 # Runtime data
 pids
 *.pid
@@ -39,6 +39,7 @@ build/Release
 
 # Dependency directories
 node_modules/
+dist/
 jspm_packages/
 
 # Snowpack dependency directory (https://snowpack.dev/)
@@ -80,7 +81,7 @@ out
 
 # Nuxt.js build / generate output
 .nuxt
-dist
+
 .output
 
 # NitroJS
