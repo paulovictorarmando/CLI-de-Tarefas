@@ -9,7 +9,7 @@ Aplicação de terminal para criar, listar, concluir e filtrar tarefas, guardada
 
 ## Instalação
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/paulovictorarmando/CLI-de-Tarefas.git
 cd CLI-de-Tarefas
 npm install
 npm run build
