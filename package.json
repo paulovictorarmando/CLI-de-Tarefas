@@ -11,7 +11,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/main.js",
-    "install:cli": "npm run build && npm link"
+    "install:cli": "npm run build"
   },
   "repository": {
     "type": "git",
